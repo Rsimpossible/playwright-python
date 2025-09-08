@@ -1,0 +1,4 @@
+__pycache__/
+.playwright/
+playwright-report/
+.env
